@@ -1,17 +1,30 @@
-# Kurt USA — Next.js App
+# Kurt USA — Propuesta de Rediseño (v3)
 
-Bite protection & K9 training gear storefront migrated to **Next.js (App Router + TypeScript)** with **GSAP 3 (ScrollTrigger + Flip)**, ready to deploy on **Vercel**.
+Este proyecto es la **tercera versión visual (v3)** de una maqueta interactiva creada con el objetivo de proponer un rediseño para el sitio web oficial de **Kurt USA**: [https://www.kurtusa.com/](https://www.kurtusa.com/).
 
-## Run locally
+- **Sitio original:** [https://www.kurtusa.com/](https://www.kurtusa.com/)
+- **Demo desplegada en Vercel:** [https://kurtusa-3.vercel.app](https://kurtusa-3.vercel.app)
+
+## Objetivo del proyecto
+
+Explorar una dirección visual moderna, clara y orientada a producto para **Kurt USA** (equipamiento K9 y trajes de mordida hechos a mano en San Antonio, TX desde 2003), poniendo el foco en la protección del figurante, la progresión del entrenamiento y una experiencia de navegación fluida mediante animaciones ligadas al scroll.
+
+## Stack tecnológico
+
+- **Next.js** (App Router + TypeScript)
+- **GSAP 3** (`ScrollTrigger` y `Flip`)
+- **Vercel** para compilación y despliegue continuo desde GitHub
+
+## Ejecutar en local
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Abre [http://localhost:3000](http://localhost:3000) en tu navegador.
 
-## Production build & lint
+## Verificación y build de producción
 
 ```bash
 npm run lint
@@ -19,17 +32,17 @@ npm run build
 npm run start
 ```
 
-## Deploy to Vercel
+## Despliegue en Vercel
 
-1. Push this repository to GitHub, GitLab, or Bitbucket and import it in [vercel.com/new](https://vercel.com/new) (Vercel detects Next.js automatically).
-2. Or deploy directly from the CLI:
-   ```bash
-   npx vercel
-   ```
+El proyecto está enlazado a Vercel mediante la rama `main` del repositorio en GitHub. Cada `git push` a `main` genera automáticamente un nuevo despliegue en producción, o bien puedes desplegar manualmente con:
 
-## Assets
+```bash
+npx vercel --prod
+```
 
-- `public/assets/products/` — product cutouts (transparent WebP).
-- `public/assets/photos/` — field photos.
-- `public/assets/seq/` — 91 frames for the scroll-driven "Impact study" sequence.
-- Bite-suit images in the horizontal lineup load from `kurtusa.com`; if they fail, a local fallback photo is shown.
+## Estructura de assets
+
+- `public/assets/products/` — recortes de productos (WebP con fondo transparente).
+- `public/assets/photos/` — fotografías de campo.
+- `public/assets/seq/` — 91 fotogramas para la secuencia interactiva *"Impact study"* controlada por scroll.
+- Las imágenes de los trajes Demanet en el carrusel horizontal cargan desde [kurtusa.com](https://www.kurtusa.com/) y usan una fotografía local como respaldo si fallan.
